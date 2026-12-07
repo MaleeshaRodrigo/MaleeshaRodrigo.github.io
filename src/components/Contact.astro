@@ -19,21 +19,23 @@ const phone = '076 796 3545';
         </p>
       </div>
 
-      <div class="md:col-span-5 md:text-right">
-        <a
-          href={`mailto:${email}?subject=Data%20Engineer%20opportunity`}
-          class="inline-flex w-full items-center justify-center rounded-full bg-coral px-6 py-4 text-base font-semibold text-white transition hover:bg-coral-deep md:w-auto"
-        >
-          Email me
-        </a>
-        <a
-          href={assets.documents.cv}
-          target="_blank"
-          rel="noopener noreferrer"
-          class="mt-3 inline-flex w-full items-center justify-center rounded-full border border-navy/20 bg-white px-6 py-4 text-base font-semibold text-navy transition hover:border-coral hover:text-coral md:mt-4 md:w-auto md:ml-0"
-        >
-          Download CV
-        </a>
+      <div class="md:col-span-5">
+        <div class="flex flex-col gap-3 sm:flex-row sm:flex-wrap md:justify-end">
+          <a
+            href={`mailto:${email}?subject=Data%20Engineer%20opportunity`}
+            class="inline-flex items-center justify-center rounded-full bg-coral px-6 py-4 text-base font-semibold text-white transition hover:bg-coral-deep"
+          >
+            Email me
+          </a>
+          <a
+            href={assets.documents.cv}
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center justify-center rounded-full border border-navy/20 bg-white px-6 py-4 text-base font-semibold text-navy transition hover:border-coral hover:text-coral"
+          >
+            Download CV
+          </a>
+        </div>
       </div>
     </div>
 
