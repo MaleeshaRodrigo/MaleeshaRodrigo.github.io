@@ -1,4 +1,4 @@
-# Maleesha Achintha — Data Engineer Portfolio
+# Maleesha Achintha — Software Engineer Portfolio
 
 Modern static portfolio built with [Astro](https://astro.build) and [Tailwind CSS](https://tailwindcss.com), deployed to GitHub Pages.
 
